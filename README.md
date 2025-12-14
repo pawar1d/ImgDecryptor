@@ -2,8 +2,6 @@
 
 Console decrypt/decompress/extract tool for `.img` archives produced/handled by **fastman92 IMG Console 2.2**.
 
-Crypto/key behavior is taken from `RE/*.md` and the IDA database of `fastman92ImgConsole32.exe` (not from `IMG-Console-master`).
-
 ## Build (Windows)
 Open `img-decryptor/img-decryptor.sln` in Visual Studio 2022 and build `Release|x86` (or `Release|x64`).
 
