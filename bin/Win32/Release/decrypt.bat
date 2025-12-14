@@ -1,0 +1,1 @@
+img-decryptor.exe "PEDS.img" --make-decrypted-archive
