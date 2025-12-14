@@ -1,0 +1,13 @@
+# Build artifacts
+/build/
+/out/
+/*.exe
+/*.pdb
+/*.ilk
+/*.obj
+/.vs/
+
+# User config
+/keys.json
+
+/obj/Win32/Release
