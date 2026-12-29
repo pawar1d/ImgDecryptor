@@ -311,9 +311,6 @@ int main(int argc, char** argv) {
               ++validationWarn;
               if (isRwExt) {
                 ++consecutiveRwValidationFailures;
-                if (validatedOk == 0 && consecutiveRwValidationFailures >= 3) {
-                  throw std::runtime_error("Too many early RW validation failures; likely wrong key/mode");
-                }
               }
             }
           } else if (isRwExt) {
@@ -343,7 +340,6 @@ int main(int argc, char** argv) {
           if (ext2 == ".dff" || ext2 == ".txd") {
             ++consecutiveRwValidationFailures;
           }
-          if (validatedOk == 0 && consecutiveRwValidationFailures >= 3) break; // likely wrong key/mode; stop early
           continue;
         }
       }
